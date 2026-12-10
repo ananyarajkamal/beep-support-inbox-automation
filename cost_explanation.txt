@@ -1,0 +1,16 @@
+Cost per 1,000 messages
+
+Model: qwen/qwen3.8-27b via Groq.
+Basis: actual 200 classifications and 10 drafted replies in this run.
+Pricing: USD 0.8 input and USD 4.0 output per million tokens.
+Formula: sum of token costs across all production attempts, including reported retries.
+Main scenario: 1,000 classifications and 50 replies.
+Projection from reported usage: 0.379592 USD.
+Usage status: INCOMPLETE: some attempts have unknown token usage.
+Unknown attempts: 65.
+
+If incomplete, the reported-usage amount is a partial estimate, not a complete cost or invoice. Missing usage is not treated as zero. Reconcile with provider billing if an exact amount is required.
+Test calls and earlier three-model experiments are separate.
+Taxes, credits, human review time and optional hosting are excluded.
+The one-time production run used 10 replies; 50 replies per 1,000 preserves that ratio.
+Source: https://console.groq.com/docs/models (checked 2026-12-10).
